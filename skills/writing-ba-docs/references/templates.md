@@ -43,7 +43,7 @@ Every `BRIEF.md`, `PRD.md`, `SRS.md`, `SPEC.md`, bot target included:
 ---
 feature: student-import-export     # slug kebab-case tiếng Anh
 app: <app>
-jira: <TICKET>                     # mã ticket; nhiều mã thì cách nhau dấu phẩy
+issue: <TICKET>                    # mã issue/ticket; nhiều mã thì cách nhau dấu phẩy
 size: high                         # low | medium | high | xhigh
 status: draft                      # draft | approved | in-dev | shipped
 owner: <BA hoặc người viết>

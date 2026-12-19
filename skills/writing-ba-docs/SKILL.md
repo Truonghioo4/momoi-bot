@@ -53,7 +53,7 @@ Repos: the ones the owner assigns. Use the assigned worktree or look it up by re
    | high | `BRIEF.md` → `PRD.md` → `SRS.md` → `SPEC.md`, in order | Write the whole set, checking each file before the next; ACs waiting on an open `Q-xx` stay one-line placeholders (content-rules); one gate |
    | xhigh | Same as high, then split into parts (`templates.md` section 7) | Same as high; each part passes the gate before coding |
 
-   Every file has frontmatter `feature, app, jira, size, status: draft, owner, updated`, the file header block and
+   Every file has frontmatter `feature, app, issue, size, status: draft, owner, updated`, the file header block and
    a `Lịch sử đổi` section at the end, bot target included.
 
    Size high, xhigh: I write every file myself, in order (PRD as Product Manager, SRS as Systems Analyst, SPEC as
